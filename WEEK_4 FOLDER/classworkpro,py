@@ -1,0 +1,22 @@
+
+def apply_discount(price, discount_percent):
+   discount_amount = price * (discount_percent / 100)
+   return price - discount_amount
+
+
+def calculate_delivery (order_total):
+    if order_total >=15000 :
+        return 0
+    else :
+        return 2000
+
+#calculate_delivery(2000000)
+#print("your delivery fee is",calculate_delivery(2000000))
+#calculate_delivery(1222)
+#print("your delivery fee is",calculate_delivery(12233))
+
+def calculate_final_bill(cart_price, discount_percent):
+    discounted_price = apply_discount(cart_price, discount_percent)
+    delivery_fee = calculate_delivery(discounted_price)
+    final_total = discounted_price + delivery_fee
+    return final_total
