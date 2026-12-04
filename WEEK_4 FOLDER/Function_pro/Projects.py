@@ -45,3 +45,7 @@ def employee(name,department = "IT",salary = 50000):
 employee("kappy")
 employee("john",department="Hr")
 employee("mary",salary=80000)
+
+
+
+
